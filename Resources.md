@@ -1,3 +1,7 @@
+### About refined
+
+http://milessabin.com/talks/2015/12/11/typelevel-scalax-2015/#79
+
 ### Refinement types
 
 https://ucsd-progsys.github.io/liquidhaskell-tutorial/01-intro.html
