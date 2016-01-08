@@ -1,5 +1,3 @@
-# refined on Stack Overflow
-
 This is a list of Stack Overflow questions where refined is mentioned:
 
 * http://stackoverflow.com/questions/33383002/how-to-enforce-a-collection-seq-list-etc-to-accept-only-positive-integers
