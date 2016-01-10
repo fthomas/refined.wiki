@@ -1,6 +1,6 @@
 ### About refined
 
-http://milessabin.com/talks/2015/12/11/typelevel-scalax-2015/#79
+* http://milessabin.com/talks/2015/12/11/typelevel-scalax-2015/#79
 
 ### Refinement types
 
@@ -9,4 +9,4 @@ http://milessabin.com/talks/2015/12/11/typelevel-scalax-2015/#79
 
 ### Validation
 
-http://koff.io/posts/292173-validation-in-scala/
+* http://koff.io/posts/292173-validation-in-scala/
