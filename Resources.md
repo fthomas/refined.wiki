@@ -4,7 +4,7 @@
 
 ### Refinement types
 
-* https://ucsd-progsys.github.io/liquidhaskell-tutorial/01-intro.html
+* https://ucsd-progsys.github.io/liquidhaskell-tutorial/
 * [LambdaConf 2015 - LiquidHaskell Refinement Types for Haskell Ranjit Jhala](https://www.youtube.com/watch?v=vQrutfPAERQ)
 
 ### Validation
