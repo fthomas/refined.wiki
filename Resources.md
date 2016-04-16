@@ -10,4 +10,5 @@
 
 ### Validation
 
+* http://pavkin.ru/custom-data-validation-rules-with-shapeless-tags/
 * http://koff.io/posts/292173-validation-in-scala/
