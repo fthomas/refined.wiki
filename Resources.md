@@ -1,5 +1,6 @@
 ### About refined
 
+* http://fthomas.github.io/talks/2016-04-14-refined/
 * http://milessabin.com/talks/2015/12/11/typelevel-scalax-2015/#79
 
 ### Refinement types
