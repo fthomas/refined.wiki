@@ -1,7 +1,8 @@
 ### About refined
 
-* http://fthomas.github.io/talks/2016-04-14-refined/
-* http://milessabin.com/talks/2015/12/11/typelevel-scalax-2015/#79
+* 2016-05-04: [Refinement Types in Scala with refined](http://fthomas.github.io/talks/2016-05-04-refined/) at the [Typelevel Summit Oslo](http://typelevel.org/event/2016-05-summit-oslo/) by [@fthomas][@fthomas]
+* 2016-04-14: [Refinement Types in Scala mit refined](http://fthomas.github.io/talks/2016-04-14-refined/) beim M-net Developer Day von [@fthomas][@fthomas]
+* 2015-12-11: [Typelevel - the benefits of collaboration](http://milessabin.com/talks/2015/12/11/typelevel-scalax-2015/#79) at [Scala eXchange 2015](https://skillsmatter.com/conferences/6862-scala-exchange-2015) by [@milessabin][@milessabin]
 
 ### Refinement types
 
@@ -12,3 +13,6 @@
 
 * http://pavkin.ru/custom-data-validation-rules-with-shapeless-tags/
 * http://koff.io/posts/292173-validation-in-scala/
+
+[@fthomas]: https://github.com/fthomas
+[@milessabin]: https://github.com/milessabin
