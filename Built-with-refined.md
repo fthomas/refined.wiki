@@ -15,8 +15,12 @@ If you have a project that uses the library to enforce more static guarantees an
 * [play-json-refined](https://github.com/lunaryorn/play-json-refined) -
   provides Play JSON `Reads`/`Writes` instances for refined types
 * [Quasar](https://github.com/quasar-analytics/quasar) - is an open source
-  NoSQL analytics engine which uses **refined** for natural and positive
+  NoSQL analytics engine which uses refined for natural and positive
   integer types
+* [rvi_sota_server](https://github.com/GENIVI/rvi_sota_server) - the SOTA
+  Server Reference Implementation uses refined for domain specific types
+  like the [vehicle identification number (VIN)](https://en.wikipedia.org/wiki/Vehicle_identification_number)
+  which are specified by an ISO standard
 * Your project here :-)
 
 ## Companies using refined
