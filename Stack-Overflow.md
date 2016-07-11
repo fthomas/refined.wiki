@@ -1,5 +1,6 @@
 This is a list of Stack Overflow questions where refined is mentioned:
 
+* http://stackoverflow.com/questions/38285442/scala-refined-integer-for-both-compile-time-literal-and-run-time-variable
 * http://stackoverflow.com/questions/37487159/scala-type-for-limiting-an-int-to-a-range
 * http://stackoverflow.com/questions/36611570/conditional-implicit-functions-in-scala
 * http://stackoverflow.com/questions/36440781/size-parameterization-in-scala
