@@ -1,5 +1,6 @@
 ### About refined
 
+* 2016-12-24: [Refined Configuration](https://blog.vlovgr.se/posts/2016-12-24-refined-configuration.html) - a blog post about using [PureConfig](https://github.com/melrief/pureconfig) with refined by [@vlovgr][@vlovgr] 
 * 2016-09-30: [Typelevel and ScalaCheck](https://noelmarkham.github.io/typelevel-scalacheck/) at the [Typelevel Community Conference Cádiz](http://typelevel.org/event/2016-09-conf-cadiz/) by [@noelmarkham][@noelmarkham]
 * 2016-05-04: [Refinement Types in Scala with refined](https://www.youtube.com/watch?v=zExb9x3fzKs) ([slides](http://fthomas.github.io/talks/2016-05-04-refined/)) at the [Typelevel Summit Oslo](http://typelevel.org/event/2016-05-summit-oslo/) by [@fthomas][@fthomas]
 * 2016-04-14: [Refinement Types in Scala mit refined](http://fthomas.github.io/talks/2016-04-14-refined/) beim M-net Developer Day von [@fthomas][@fthomas]
@@ -18,3 +19,4 @@
 [@fthomas]: https://github.com/fthomas
 [@milessabin]: https://github.com/milessabin
 [@noelmarkham]: https://github.com/noelmarkham
+[@vlovgr]: https://github.com/vlovgr
