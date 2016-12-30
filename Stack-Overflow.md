@@ -1,5 +1,6 @@
 This is a list of Stack Overflow questions where refined is mentioned:
 
+* http://stackoverflow.com/questions/40094780/enforcing-non-emptyness-of-scala-varargs-at-compile-time
 * http://stackoverflow.com/questions/39355794/how-can-i-enforce-compile-time-constraints-on-values-for-scala-methods
 * http://stackoverflow.com/questions/38285442/scala-refined-integer-for-both-compile-time-literal-and-run-time-variable
 * http://stackoverflow.com/questions/37487159/scala-type-for-limiting-an-int-to-a-range
