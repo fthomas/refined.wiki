@@ -1,5 +1,6 @@
 ### About refined
 
+* 2017-06-03: [Refined Types for Validated Configurations](https://vlovgr.github.io/refined-types/) at the [Typelevel Summit Copenhagen](http://typelevel.org/event/2017-06-summit-copenhagen/) by [@vlovgr][@vlovgr] 
 * 2017-03-07: [Refining your data from configuration to database](https://underscore.io/blog/posts/2017/03/07/refined-data-config-database.html) by [@pvillega][@pvillega]
 * 2016-12-24: [Refined Configuration](https://blog.vlovgr.se/posts/2016-12-24-refined-configuration.html) - a blog post about using [PureConfig](https://github.com/melrief/pureconfig) with refined by [@vlovgr][@vlovgr] 
 * 2016-09-30: [Typelevel and ScalaCheck](https://noelmarkham.github.io/typelevel-scalacheck/) at the [Typelevel Community Conference Cádiz](http://typelevel.org/event/2016-09-conf-cadiz/) by [@noelmarkham][@noelmarkham]
