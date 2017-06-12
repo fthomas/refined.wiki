@@ -1,5 +1,6 @@
 ### About refined
 
+* 2017-06-10: [Defusing the Configuration Time Bomb](http://leifwickland.github.io/presentations/configBomb/) at [Big Sky Dev Con 2017](http://bigskydevcon.org/2017-schedule/) by [@leifwickland][@leifwickland]
 * 2017-06-03: [Refined Types for Validated Configurations](https://vlovgr.github.io/refined-types/) at the [Typelevel Summit Copenhagen](http://typelevel.org/event/2017-06-summit-copenhagen/) by [@vlovgr][@vlovgr] 
 * 2017-03-07: [Refining your data from configuration to database](https://underscore.io/blog/posts/2017/03/07/refined-data-config-database.html) by [@pvillega][@pvillega]
 * 2016-12-24: [Refined Configuration](https://blog.vlovgr.se/posts/2016-12-24-refined-configuration.html) - a blog post about using [PureConfig](https://github.com/melrief/pureconfig) with refined by [@vlovgr][@vlovgr] 
@@ -19,6 +20,7 @@
 * http://koff.io/posts/292173-validation-in-scala/
 
 [@fthomas]: https://github.com/fthomas
+[@leifwickland]: https://github.com/leifwickland
 [@milessabin]: https://github.com/milessabin
 [@noelmarkham]: https://github.com/noelmarkham
 [@pvillega]: https://github.com/pvillega
