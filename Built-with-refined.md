@@ -17,6 +17,7 @@ If you have a project that uses the library to enforce more static guarantees an
 * [Quasar](https://github.com/quasar-analytics/quasar) - is an open source
   NoSQL analytics engine which uses refined for natural and positive
   integer types
+* [refined-anorm](https://github.com/derekmorr/refined-anorm/) - provides refined support the [anorm](https://github.com/playframework/anorm) database access layer
 * [rvi_sota_server](https://github.com/GENIVI/rvi_sota_server) - the SOTA
   Server Reference Implementation uses refined for domain specific types
   like the [vehicle identification number (VIN)](https://en.wikipedia.org/wiki/Vehicle_identification_number)
