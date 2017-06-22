@@ -1,5 +1,6 @@
 ### About refined
 
+* 2017-06-22: [Validated Configurations with Ciris](http://typelevel.org/blog/2017/06/21/ciris.html) by [@vlovgr][@vlovgr]
 * 2017-06-10: [Defusing the Configuration Time Bomb](http://leifwickland.github.io/presentations/configBomb/) at [Big Sky Dev Con 2017](http://bigskydevcon.org/2017-schedule/) by [@leifwickland][@leifwickland]
 * 2017-06-03: [Refined Types for Validated Configurations](https://vlovgr.github.io/refined-types/) at the [Typelevel Summit Copenhagen](http://typelevel.org/event/2017-06-summit-copenhagen/) by [@vlovgr][@vlovgr] 
 * 2017-03-07: [Refining your data from configuration to database](https://underscore.io/blog/posts/2017/03/07/refined-data-config-database.html) by [@pvillega][@pvillega]
