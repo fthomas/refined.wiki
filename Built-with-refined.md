@@ -9,6 +9,8 @@ If you have a project that uses the library to enforce more static guarantees an
   types from and to JSON
 * [circe](https://github.com/travisbrown/circe) - provides the circe-refined
   subproject for (de)serialization of refined types from and to JSON
+* [decline](https://github.com/bkirwi/decline)
+* [doobie](https://github.com/tpolecat/doobie)
 * [Monocle](https://github.com/julien-truffaut/Monocle) - provides the
   monocle-refined subproject which contains lenses for safe bit indexing
   into primitive types
