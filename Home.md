@@ -1,1 +1,1 @@
-Welcome to the refined wiki!
+Welcome to the **refined** wiki!
