@@ -1,6 +1,6 @@
-### About refined
+This page lists blog posts, talks, or slides or any other material about or that is related to **refined**. You are encouraged to add your own or missing content this list!
 
-* 2017-11-02: [Let The Compiler Help You](https://speakerdeck.com/markus1189/let-the-compiler-help-you) by [@markus1189][@markus1189]
+* 2017-11-02: [Let The Compiler Help You](https://speakerdeck.com/markus1189/let-the-compiler-help-you) at [Scala.IO 2017](https://scala.io/) by [@markus1189][@markus1189]
 * 2017-10-10: [Refined types, what are they good for?](https://beyondthelines.net/programming/refined-types/) by [@btlines][@btlines]
 * 2017-06-22: [Validated Configurations with Ciris](http://typelevel.org/blog/2017/06/21/ciris.html) by [@vlovgr][@vlovgr]
 * 2017-06-10: [Defusing the Configuration Time Bomb](http://leifwickland.github.io/presentations/configBomb/) at [Big Sky Dev Con 2017](http://bigskydevcon.org/2017-schedule/) by [@leifwickland][@leifwickland]
@@ -11,16 +11,6 @@
 * 2016-05-04: [Refinement Types in Scala with refined](https://www.youtube.com/watch?v=zExb9x3fzKs) ([slides](http://fthomas.github.io/talks/2016-05-04-refined/)) at the [Typelevel Summit Oslo](http://typelevel.org/event/2016-05-summit-oslo/) by [@fthomas][@fthomas]
 * 2016-04-14: [Refinement Types in Scala mit refined](http://fthomas.github.io/talks/2016-04-14-refined/) beim M-net Developer Day von [@fthomas][@fthomas]
 * 2015-12-11: [Typelevel - the benefits of collaboration](http://milessabin.com/talks/2015/12/11/typelevel-scalax-2015/#79) at [Scala eXchange 2015](https://skillsmatter.com/conferences/6862-scala-exchange-2015) by [@milessabin][@milessabin]
-
-### Refinement types
-
-* https://ucsd-progsys.github.io/liquidhaskell-tutorial/
-* [LambdaConf 2015 - LiquidHaskell Refinement Types for Haskell Ranjit Jhala](https://www.youtube.com/watch?v=vQrutfPAERQ)
-
-### Validation
-
-* http://pavkin.ru/custom-data-validation-rules-with-shapeless-tags/
-* http://koff.io/posts/292173-validation-in-scala/
 
 [@btlines]: https://github.com/btlines
 [@fthomas]: https://github.com/fthomas
