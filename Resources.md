@@ -1,5 +1,6 @@
 ### About refined
 
+* 2017-11-02: [Let The Compiler Help You](https://speakerdeck.com/markus1189/let-the-compiler-help-you) by [@markus1189][@markus1189]
 * 2017-10-10: [Refined types, what are they good for?](https://beyondthelines.net/programming/refined-types/) by [@btlines][@btlines]
 * 2017-06-22: [Validated Configurations with Ciris](http://typelevel.org/blog/2017/06/21/ciris.html) by [@vlovgr][@vlovgr]
 * 2017-06-10: [Defusing the Configuration Time Bomb](http://leifwickland.github.io/presentations/configBomb/) at [Big Sky Dev Con 2017](http://bigskydevcon.org/2017-schedule/) by [@leifwickland][@leifwickland]
@@ -24,6 +25,7 @@
 [@btlines]: https://github.com/btlines
 [@fthomas]: https://github.com/fthomas
 [@leifwickland]: https://github.com/leifwickland
+[@markus1189]: https://github.com/markus1189
 [@milessabin]: https://github.com/milessabin
 [@noelmarkham]: https://github.com/noelmarkham
 [@pvillega]: https://github.com/pvillega
