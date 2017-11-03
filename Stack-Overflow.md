@@ -1,4 +1,4 @@
-This is a list of Stack Overflow questions where refined is mentioned:
+This is a list of Stack Overflow questions where **refined** is mentioned:
 
 * http://stackoverflow.com/questions/43051076/refined-and-existential-types-for-runtime-values
 * http://stackoverflow.com/questions/40094780/enforcing-non-emptyness-of-scala-varargs-at-compile-time
