@@ -1,5 +1,6 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to **refined**. You are encouraged to add your own or missing content this list!
 
+* 2017-11-17: [Defusing the Configuration Time Bomb with PureConfig and Refined](https://www.youtube.com/watch?v=NjqRi-cF3-g) ([slides](http://leifwickland.github.io/presentations/configBomb.sbtb)) at [Scale by the Bay 2017](http://scale.bythebay.io/) by [@leifwickland][@leifwickland]
 * 2017-11-02: [Let The Compiler Help You](https://speakerdeck.com/markus1189/let-the-compiler-help-you) at [Scala.IO 2017](https://scala.io/) by [@markus1189][@markus1189]
 * 2017-10-10: [Refined types, what are they good for?](https://beyondthelines.net/programming/refined-types/) by [@btlines][@btlines]
 * 2017-06-22: [Validated Configurations with Ciris](http://typelevel.org/blog/2017/06/21/ciris.html) by [@vlovgr][@vlovgr]
