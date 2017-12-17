@@ -1,5 +1,6 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to **refined**. You are encouraged to add your own or missing content this list!
 
+* 2017-12-16: [A tour of Typelevel by way of Circe](https://meta.plasm.us/slides/circe/tour/) at the [ScalaX2gether Community Day](https://skillsmatter.com/conferences/9776-scalax2gether-community-day) by [@travisbrown][@travisbrown]
 * 2017-12-15: [Refinement Types In Practice](https://kwark.github.io/refined-in-practice/) at [Scala eXchange 2017](https://skillsmatter.com/conferences/8784-scala-exchange-2017) by [@kwark][@kwark] 
 * 2017-11-17: [Defusing the Configuration Time Bomb with PureConfig and Refined](https://www.youtube.com/watch?v=NjqRi-cF3-g) ([slides](http://leifwickland.github.io/presentations/configBomb.sbtb)) at [Scale by the Bay 2017](http://scale.bythebay.io/) by [@leifwickland][@leifwickland]
 * 2017-11-02: [Let The Compiler Help You](https://speakerdeck.com/markus1189/let-the-compiler-help-you) at [Scala.IO 2017](https://scala.io/) by [@markus1189][@markus1189]
@@ -22,4 +23,5 @@ This page lists blog posts, talks, or slides or any other material about or that
 [@milessabin]: https://github.com/milessabin
 [@noelmarkham]: https://github.com/noelmarkham
 [@pvillega]: https://github.com/pvillega
+[@travisbrown]: https://github.com/travisbrown
 [@vlovgr]: https://github.com/vlovgr
