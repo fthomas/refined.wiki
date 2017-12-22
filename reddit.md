@@ -1,0 +1,1 @@
+* https://www.reddit.com/r/scala/comments/7l0ox3/scala_design_by_contract/
