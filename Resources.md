@@ -1,5 +1,6 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to **refined**. You are encouraged to add your own or missing content this list!
 
+* 2017-12-26: [refined を使って分数の制約を型で表してみる](https://qiita.com/yasuabe2613/items/a1fabb47bb5b20a80b7a) by [@yasuabe2613](https://qiita.com/yasuabe2613)
 * 2017-12-16: [A tour of Typelevel by way of Circe](https://meta.plasm.us/slides/circe/tour/) at the [ScalaX2gether Community Day](https://skillsmatter.com/conferences/9776-scalax2gether-community-day) by [@travisbrown][@travisbrown]
 * 2017-12-15: [Refinement Types In Practice](https://skillsmatter.com/skillscasts/10967-refinement-types-in-practice) ([slides](https://kwark.github.io/refined-in-practice/)) at [Scala eXchange 2017](https://skillsmatter.com/conferences/8784-scala-exchange-2017) by [@kwark][@kwark] 
 * 2017-12-01: [refinedで値が満たすべき条件を型で表現する](https://dev.classmethod.jp/server-side/scala/refined-scala/) by [山崎 理弘](https://dev.classmethod.jp/author/yamasaki-michihiro/)
