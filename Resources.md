@@ -1,5 +1,6 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to **refined**. You are encouraged to add your own or missing content this list!
 
+* 2018-04-04: [Tests - can we have too many?](https://github.com/wjlow/blog/blob/3c27de716b40660801e68561252883fd0428395e/Tests.md) blog post by [@wjlow][@wjlow]
 * 2018-03-13: [The Ascent To Idris](http://slides.com/zainabali_/the-ascent-to-idris#/) at the [London Scala User Group](https://www.meetup.com/london-scala/) by [@zainab-ali][@zainab-ali]
 * 2017-12-26: [refined を使って分数の制約を型で表してみる](https://qiita.com/yasuabe2613/items/a1fabb47bb5b20a80b7a) by [@yasuabe2613](https://qiita.com/yasuabe2613)
 * 2017-12-16: [A tour of Typelevel by way of Circe](https://meta.plasm.us/slides/circe/tour/) at the [ScalaX2gether Community Day](https://skillsmatter.com/conferences/9776-scalax2gether-community-day) by [@travisbrown][@travisbrown]
@@ -30,4 +31,5 @@ This page lists blog posts, talks, or slides or any other material about or that
 [@pvillega]: https://github.com/pvillega
 [@travisbrown]: https://github.com/travisbrown
 [@vlovgr]: https://github.com/vlovgr
+[@wjlow]: https://github.com/wjlow
 [@zainab-ali]: https://github.com/zainab-ali
