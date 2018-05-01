@@ -1,5 +1,6 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to **refined**. You are encouraged to add your own or missing content this list!
 
+* 2018-04-30: [Refinement Types In Practice](https://kwark.github.io/refined-in-practice-bescala/#1) at the [@BeScala meetup](https://www.meetup.com/BeScala/events/248431138/) by [@kwark][@kwark]
 * 2018-04-04: [Tests - can we have too many?](https://github.com/wjlow/blog/blob/3c27de716b40660801e68561252883fd0428395e/Tests.md) blog post by [@wjlow][@wjlow]
 * 2018-03-13: [The Ascent To Idris](http://slides.com/zainabali_/the-ascent-to-idris#/) at the [London Scala User Group](https://www.meetup.com/london-scala/) by [@zainab-ali][@zainab-ali]
 * 2017-12-26: [refined を使って分数の制約を型で表してみる](https://qiita.com/yasuabe2613/items/a1fabb47bb5b20a80b7a) by [@yasuabe2613](https://qiita.com/yasuabe2613)
@@ -14,7 +15,7 @@ This page lists blog posts, talks, or slides or any other material about or that
 * 2017-06-10: [Defusing the Configuration Time Bomb](http://leifwickland.github.io/presentations/configBomb/) at [Big Sky Dev Con 2017](http://bigskydevcon.org/2017-schedule/) by [@leifwickland][@leifwickland]
 * 2017-06-03: [Refined Types for Validated Configurations](https://vlovgr.github.io/refined-types/) at the [Typelevel Summit Copenhagen](http://typelevel.org/event/2017-06-summit-copenhagen/) by [@vlovgr][@vlovgr] 
 * 2017-03-07: [Refining your data from configuration to database](https://underscore.io/blog/posts/2017/03/07/refined-data-config-database.html) by [@pvillega][@pvillega]
-* 2016-12-24: [Refined Configuration](https://blog.vlovgr.se/posts/2016-12-24-refined-configuration.html) - a blog post about using [PureConfig](https://github.com/melrief/pureconfig) with refined by [@vlovgr][@vlovgr] 
+* 2016-12-24: [Refined Configuration](https://blog.vlovgr.se/posts/2016-12-24-refined-configuration.html) blog post about using [PureConfig](https://github.com/melrief/pureconfig) with refined by [@vlovgr][@vlovgr] 
 * 2016-09-30: [Typelevel and ScalaCheck](https://noelmarkham.github.io/typelevel-scalacheck/) at the [Typelevel Community Conference Cádiz](http://typelevel.org/event/2016-09-conf-cadiz/) by [@noelmarkham][@noelmarkham]
 * 2016-05-04: [Refinement Types in Scala with refined](https://www.youtube.com/watch?v=zExb9x3fzKs) ([slides](http://fthomas.github.io/talks/2016-05-04-refined/)) at the [Typelevel Summit Oslo](http://typelevel.org/event/2016-05-summit-oslo/) by [@fthomas][@fthomas]
 * 2016-04-14: [Refinement Types in Scala mit refined](http://fthomas.github.io/talks/2016-04-14-refined/) beim M-net Developer Day von [@fthomas][@fthomas]
