@@ -1,5 +1,7 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to **refined**. You are encouraged to add your own or missing content this list!
 
+* 2018-05-17: [Strings are Evil: Methods to hide the use of primitive types](https://eu.scaladays.org/lect-6941-strings-are-evil%3A-methods-to-hide-the-use-of-primitive-types.html) at [Scala Days Berlin 2018](https://eu.scaladays.org) by [@noelwelsh][@noelwelsh]
+* 2018-05-16: [Literal types, what they are good for?](https://eu.scaladays.org/lect-6941-strings-are-evil%3A-methods-to-hide-the-use-of-primitive-types.html) at [Scala Days Berlin 2018](https://eu.scaladays.org) by [@tabdulradi][@tabdulradi]
 * 2018-04-30: [Refinement Types In Practice](https://kwark.github.io/refined-in-practice-bescala/#1) at the [@BeScala meetup](https://www.meetup.com/BeScala/events/248431138/) by [@kwark][@kwark]
 * 2018-04-04: [Tests - can we have too many?](https://github.com/wjlow/blog/blob/3c27de716b40660801e68561252883fd0428395e/Tests.md) blog post by [@wjlow][@wjlow]
 * 2018-03-13: [The Ascent To Idris](http://slides.com/zainabali_/the-ascent-to-idris#/) at the [London Scala User Group](https://www.meetup.com/london-scala/) by [@zainab-ali][@zainab-ali]
@@ -30,7 +32,9 @@ This page lists blog posts, talks, or slides or any other material about or that
 [@markus1189]: https://github.com/markus1189
 [@milessabin]: https://github.com/milessabin
 [@noelmarkham]: https://github.com/noelmarkham
+[@noelwelsh]: https://github.com/noelwelsh
 [@pvillega]: https://github.com/pvillega
+[@tabdulradi]: https://github.com/tabdulradi
 [@travisbrown]: https://github.com/travisbrown
 [@vlovgr]: https://github.com/vlovgr
 [@wjlow]: https://github.com/wjlow
