@@ -1,5 +1,6 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to **refined**. You are encouraged to add your own or missing content this list!
 
+* 2018-06-08: [Better Types = Fewer Tests](https://www.47deg.com/presentations/2018/06/08/better-types-fewer-tests/) at the [Pamplona Software Crafters Conferenceby](https://www.47deg.com/events/swcraft-2018) by [@raulraja][@raulraja]
 * 2018-05-17: [Strings are Evil: Methods to hide the use of primitive types](https://eu.scaladays.org/lect-6941-strings-are-evil%3A-methods-to-hide-the-use-of-primitive-types.html) at [Scala Days Berlin 2018](https://eu.scaladays.org) by [@noelwelsh][@noelwelsh]
 * 2018-05-16: [Literal types, what they are good for?](https://eu.scaladays.org/lect-6941-strings-are-evil%3A-methods-to-hide-the-use-of-primitive-types.html) at [Scala Days Berlin 2018](https://eu.scaladays.org) by [@tabdulradi][@tabdulradi]
 * 2018-03-22: [Refinement Types - Tipagem ainda mais forte para Scala](https://www.youtube.com/watch?v=Zq4rkWs_ybA)  at the [scaladores meetup](https://www.meetup.com/scaladores/events/248704833/) by [@programaker][@programaker]
@@ -36,6 +37,7 @@ This page lists blog posts, talks, or slides or any other material about or that
 [@noelwelsh]: https://github.com/noelwelsh
 [@programaker]: https://github.com/programaker
 [@pvillega]: https://github.com/pvillega
+[@raulraja]: https://github.com/raulraja
 [@tabdulradi]: https://github.com/tabdulradi
 [@travisbrown]: https://github.com/travisbrown
 [@vlovgr]: https://github.com/vlovgr
