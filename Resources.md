@@ -2,8 +2,8 @@ This page lists blog posts, talks, or slides or any other material about or that
 
 * 2018-06-20: [Security in Scala: Refined Types and Object Capabilities](https://slideslive.com/38908776/security-with-scala-refined-types-and-object-capabilities) at [Scala Days New York 2018](https://na.scaladays.org) by [@wsargent][@wsargent]
 * 2018-06-08: [Better Types = Fewer Tests](https://www.youtube.com/watch?v=TScwxX62uig) ([slides](https://www.47deg.com/presentations/2018/06/08/better-types-fewer-tests/)) at the [Pamplona Software Crafters Conferenceby](https://www.47deg.com/events/swcraft-2018) by [@raulraja][@raulraja]
-* 2018-05-17: [Strings are Evil: Methods to hide the use of primitive types](https://eu.scaladays.org/lect-6941-strings-are-evil%3A-methods-to-hide-the-use-of-primitive-types.html) at [Scala Days Berlin 2018](https://eu.scaladays.org) by [@noelwelsh][@noelwelsh]
-* 2018-05-16: [Literal types, what they are good for?](https://eu.scaladays.org/lect-6941-strings-are-evil%3A-methods-to-hide-the-use-of-primitive-types.html) at [Scala Days Berlin 2018](https://eu.scaladays.org) by [@tabdulradi][@tabdulradi]
+* 2018-05-17: [Strings are Evil: Methods to hide the use of primitive types](https://slideslive.com/38908213/strings-are-evil-methods-to-hide-the-use-of-primitive-types) at [Scala Days Berlin 2018](https://eu.scaladays.org) by [@noelwelsh][@noelwelsh]
+* 2018-05-16: [Literal types, what they are good for?](https://slideslive.com/38907881/literal-types-what-they-are-good-for) at [Scala Days Berlin 2018](https://eu.scaladays.org) by [@tabdulradi][@tabdulradi]
 * 2018-03-22: [Refinement Types - Tipagem ainda mais forte para Scala](https://www.youtube.com/watch?v=Zq4rkWs_ybA)  at the [scaladores meetup](https://www.meetup.com/scaladores/events/248704833/) by [@programaker][@programaker]
 * 2018-04-30: [Refinement Types In Practice](https://kwark.github.io/refined-in-practice-bescala/#1) at the [@BeScala meetup](https://www.meetup.com/BeScala/events/248431138/) by [@kwark][@kwark]
 * 2018-04-04: [Tests - can we have too many?](https://github.com/wjlow/blog/blob/3c27de716b40660801e68561252883fd0428395e/Tests.md) blog post by [@wjlow][@wjlow]
