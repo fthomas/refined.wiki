@@ -1,5 +1,6 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to **refined**. You are encouraged to add your own or missing content this list!
 
+* 2018-06-20: [Security in Scala: Refined Types and Object Capabilities](https://slideslive.com/38908776/security-with-scala-refined-types-and-object-capabilities) at [Scala Days New York 2018](https://na.scaladays.org) by [@wsargent][@wsargent]
 * 2018-06-08: [Better Types = Fewer Tests](https://www.youtube.com/watch?v=TScwxX62uig) ([slides](https://www.47deg.com/presentations/2018/06/08/better-types-fewer-tests/)) at the [Pamplona Software Crafters Conferenceby](https://www.47deg.com/events/swcraft-2018) by [@raulraja][@raulraja]
 * 2018-05-17: [Strings are Evil: Methods to hide the use of primitive types](https://eu.scaladays.org/lect-6941-strings-are-evil%3A-methods-to-hide-the-use-of-primitive-types.html) at [Scala Days Berlin 2018](https://eu.scaladays.org) by [@noelwelsh][@noelwelsh]
 * 2018-05-16: [Literal types, what they are good for?](https://eu.scaladays.org/lect-6941-strings-are-evil%3A-methods-to-hide-the-use-of-primitive-types.html) at [Scala Days Berlin 2018](https://eu.scaladays.org) by [@tabdulradi][@tabdulradi]
@@ -42,4 +43,5 @@ This page lists blog posts, talks, or slides or any other material about or that
 [@travisbrown]: https://github.com/travisbrown
 [@vlovgr]: https://github.com/vlovgr
 [@wjlow]: https://github.com/wjlow
+[@wsargent]: https://github.com/wsargent
 [@zainab-ali]: https://github.com/zainab-ali
