@@ -1,5 +1,6 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to **refined**. You are encouraged to add your own or missing content this list!
 
+* 2018-08-24: [Functional Programming for Mortals](https://leanpub.com/fpmortals) by [@fommil][@fommil]
 * 2018-06-20: [Security in Scala: Refined Types and Object Capabilities](https://slideslive.com/38908776/security-with-scala-refined-types-and-object-capabilities) at [Scala Days New York 2018](https://na.scaladays.org) by [@wsargent][@wsargent]
 * 2018-06-08: [Better Types = Fewer Tests](https://www.youtube.com/watch?v=TScwxX62uig) ([slides](https://www.47deg.com/presentations/2018/06/08/better-types-fewer-tests/)) at the [Pamplona Software Crafters Conferenceby](https://www.47deg.com/events/swcraft-2018) by [@raulraja][@raulraja]
 * 2018-05-17: [Strings are Evil: Methods to hide the use of primitive types](https://slideslive.com/38908213/strings-are-evil-methods-to-hide-the-use-of-primitive-types) at [Scala Days Berlin 2018](https://eu.scaladays.org) by [@noelwelsh][@noelwelsh]
@@ -28,6 +29,7 @@ This page lists blog posts, talks, or slides or any other material about or that
 * 2015-12-11: [Typelevel - the benefits of collaboration](http://milessabin.com/talks/2015/12/11/typelevel-scalax-2015/#79) at [Scala eXchange 2015](https://skillsmatter.com/conferences/6862-scala-exchange-2015) by [@milessabin][@milessabin]
 
 [@btlines]: https://github.com/btlines
+[@fommil]: https://github.com/fommil
 [@fthomas]: https://github.com/fthomas
 [@julien-truffaut]: https://github.com/julien-truffaut
 [@kwark]: https://github.com/kwark
