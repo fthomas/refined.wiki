@@ -1,5 +1,6 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to **refined**. You are encouraged to add your own or missing content this list!
 
+* https://blog.vlovgr.se/post/2018-09-24-io-and-logging-capabilities/
 * 2018-08-24: [Functional Programming for Mortals](https://leanpub.com/fpmortals) by [@fommil][@fommil]
 * 2018-06-20: [Security in Scala: Refined Types and Object Capabilities](https://slideslive.com/38908776/security-with-scala-refined-types-and-object-capabilities) at [Scala Days New York 2018](https://na.scaladays.org) by [@wsargent][@wsargent]
 * 2018-06-08: [Better Types = Fewer Tests](https://www.youtube.com/watch?v=TScwxX62uig) ([slides](https://www.47deg.com/presentations/2018/06/08/better-types-fewer-tests/)) at the [Pamplona Software Crafters Conferenceby](https://www.47deg.com/events/swcraft-2018) by [@raulraja][@raulraja]
