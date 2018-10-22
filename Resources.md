@@ -1,5 +1,6 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to **refined**. You are encouraged to add your own or missing content this list!
 
+* 2018-10-18: [Combining Refined Types with Type Class Derivation in Scala](https://www.youtube.com/watch?time_continue=402&v=Hq2QWbUXKbE) at [Scala in the City](https://www.signifytechnology.com/blog/2018/10/videos-from-scala-in-the-city-at-sky) by [@lacarvalho91][@lacarvalho91]
 * http://nequissimus.com/presentations/201809-scalaupnorth-refined/
 * https://blog.vlovgr.se/post/2018-09-24-io-and-logging-capabilities/
 * 2018-08-24: [Functional Programming for Mortals](https://leanpub.com/fpmortals) by [@fommil][@fommil]
@@ -35,6 +36,7 @@ This page lists blog posts, talks, or slides or any other material about or that
 [@fthomas]: https://github.com/fthomas
 [@julien-truffaut]: https://github.com/julien-truffaut
 [@kwark]: https://github.com/kwark
+[@lacarvalho91]: https://github.com/lacarvalho91
 [@leifwickland]: https://github.com/leifwickland
 [@markus1189]: https://github.com/markus1189
 [@milessabin]: https://github.com/milessabin
