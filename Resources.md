@@ -1,5 +1,6 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to **refined**. You are encouraged to add your own or missing content this list!
 
+* https://speakerdeck.com/omervk/type-your-business-at-scalaio-october-2018
 * https://www.slideshare.net/LukaJacobowitz/testing-in-the-world-of-functional-programming
 * 2018-10-24: [refinedで安全なコードを書く](https://rider-yi.github.io/2018-10-24-refined/) by [@rider-yi][@rider-yi]
 * 2018-10-18: [Combining Refined Types with Type Class Derivation in Scala](https://www.youtube.com/watch?time_continue=402&v=Hq2QWbUXKbE) at [Scala in the City](https://www.signifytechnology.com/blog/2018/10/videos-from-scala-in-the-city-at-sky) by [@lacarvalho91][@lacarvalho91]
