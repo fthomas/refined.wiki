@@ -4,7 +4,7 @@ This page lists blog posts, talks, or slides or any other material about or that
 * https://www.slideshare.net/LukaJacobowitz/testing-in-the-world-of-functional-programming
 * 2018-10-24: [refinedで安全なコードを書く](https://rider-yi.github.io/2018-10-24-refined/) by [@rider-yi][@rider-yi]
 * 2018-10-18: [Combining Refined Types with Type Class Derivation in Scala](https://www.youtube.com/watch?time_continue=402&v=Hq2QWbUXKbE) at [Scala in the City](https://www.signifytechnology.com/blog/2018/10/videos-from-scala-in-the-city-at-sky) by [@lacarvalho91][@lacarvalho91]
-* http://nequissimus.com/presentations/201809-scalaupnorth-refined/
+* 2018-09-28: [Refined JSON](http://nequissimus.com/presentations/201809-scalaupnorth-refined/) at [Scala Up North 2018](http://scalaupnorth.com/) by [@NeQuissimus][@NeQuissimus]
 * https://blog.vlovgr.se/post/2018-09-24-io-and-logging-capabilities/
 * 2018-08-24: [Functional Programming for Mortals](https://leanpub.com/fpmortals) by [@fommil][@fommil]
 * 2018-06-20: [Security in Scala: Refined Types and Object Capabilities](https://slideslive.com/38908776/security-with-scala-refined-types-and-object-capabilities) at [Scala Days New York 2018](https://na.scaladays.org) by [@wsargent][@wsargent]
@@ -43,6 +43,7 @@ This page lists blog posts, talks, or slides or any other material about or that
 [@leifwickland]: https://github.com/leifwickland
 [@markus1189]: https://github.com/markus1189
 [@milessabin]: https://github.com/milessabin
+[@NeQuissimus]: https://github.com/NeQuissimus
 [@noelmarkham]: https://github.com/noelmarkham
 [@noelwelsh]: https://github.com/noelwelsh
 [@programaker]: https://github.com/programaker
