@@ -5,7 +5,7 @@ This page lists blog posts, talks, or slides or any other material about or that
 * 2018-10-24: [refinedで安全なコードを書く](https://rider-yi.github.io/2018-10-24-refined/) by [@rider-yi][@rider-yi]
 * 2018-10-18: [Combining Refined Types with Type Class Derivation in Scala](https://www.youtube.com/watch?time_continue=402&v=Hq2QWbUXKbE) at [Scala in the City](https://www.signifytechnology.com/blog/2018/10/videos-from-scala-in-the-city-at-sky) by [@lacarvalho91][@lacarvalho91]
 * 2018-09-28: [Refined JSON](http://nequissimus.com/presentations/201809-scalaupnorth-refined/) at [Scala Up North 2018](http://scalaupnorth.com/) by [@NeQuissimus][@NeQuissimus]
-* https://blog.vlovgr.se/post/2018-09-24-io-and-logging-capabilities/
+* 2018-09-24: [IO & Logging Capabilities](https://blog.vlovgr.se/post/2018-09-24-io-and-logging-capabilities/) blog post by [@vlovgr][@vlovgr]
 * 2018-08-24: [Functional Programming for Mortals](https://leanpub.com/fpmortals) by [@fommil][@fommil]
 * 2018-06-20: [Security in Scala: Refined Types and Object Capabilities](https://slideslive.com/38908776/security-with-scala-refined-types-and-object-capabilities) at [Scala Days New York 2018](https://na.scaladays.org) by [@wsargent][@wsargent]
 * 2018-06-08: [Better Types = Fewer Tests](https://www.youtube.com/watch?v=TScwxX62uig) ([slides](https://www.47deg.com/presentations/2018/06/08/better-types-fewer-tests/)) at the [Pamplona Software Crafters Conferenceby](https://www.47deg.com/events/swcraft-2018) by [@raulraja][@raulraja]
