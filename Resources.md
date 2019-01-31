@@ -1,5 +1,6 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to **refined**. You are encouraged to add your own or missing content this list!
 
+* [Reduce the domain of your types with Refined](https://medium.com/@Methrat0n/reduce-the-domain-of-your-types-with-refined-63e8e2840b15)
 * https://speakerdeck.com/omervk/type-your-business-at-scalaio-october-2018
 * https://www.slideshare.net/LukaJacobowitz/testing-in-the-world-of-functional-programming
 * 2018-10-24: [refinedで安全なコードを書く](https://rider-yi.github.io/2018-10-24-refined/) by [@rider-yi][@rider-yi]
