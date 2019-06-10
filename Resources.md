@@ -1,5 +1,6 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to **refined**. You are encouraged to add your own or missing content this list!
 
+* http://vectos.net/posts/2019-06-10-a-functional-ecosystem.html
 * 2019-02-19: [Validate Service Configuration in Scala](https://medium.com/@alexey_novakov/validate-service-configuration-in-scala-85f661c4b5a6) by [@novakov-alexey][@novakov-alexey]
 * [Reduce the domain of your types with Refined](https://medium.com/@Methrat0n/reduce-the-domain-of-your-types-with-refined-63e8e2840b15)
 * 2018-10-31: [Type Your Business](https://speakerdeck.com/omervk/type-your-business-at-scalaio-october-2018) at [ScalaIO 2018](https://scala.io/2018/talks.html#/#DTA-1163) by [@omervk][@omervk]
