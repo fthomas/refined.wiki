@@ -1,5 +1,7 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to **refined**. You are encouraged to add your own or missing content this list!
 
+* 2019-10-31: Refined, des Types sur mesure at [ScalaIO 2019](https://schedule.scala.io/#/talk/87850) by Mohamad Kassir
+* 2019-10-30: [Une API affinée 18 mois](https://dgouyette.github.io/une-api-affinee-18-mois/#/) at [ScalaIO 2019](https://schedule.scala.io/#/talk/83107) by [@dgouyette][@dgouyette]
 * https://blog.colinbreck.com/on-eliminating-error-in-distributed-software-systems/
 * http://vectos.net/posts/2019-06-10-a-functional-ecosystem.html
 * 2019-02-19: [Validate Service Configuration in Scala](https://medium.com/@alexey_novakov/validate-service-configuration-in-scala-85f661c4b5a6) by [@novakov-alexey][@novakov-alexey]
@@ -39,6 +41,7 @@ This page lists blog posts, talks, or slides or any other material about or that
 * 2015-12-11: [Typelevel - the benefits of collaboration](http://milessabin.com/talks/2015/12/11/typelevel-scalax-2015/#79) at [Scala eXchange 2015](https://skillsmatter.com/conferences/6862-scala-exchange-2015) by [@milessabin][@milessabin]
 
 [@btlines]: https://github.com/btlines
+[@dgouyette]: https://github.com/dgouyette
 [@fommil]: https://github.com/fommil
 [@fthomas]: https://github.com/fthomas
 [@julien-truffaut]: https://github.com/julien-truffaut
