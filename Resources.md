@@ -1,5 +1,6 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to **refined**. You are encouraged to add your own or missing content this list!
 
+* 2019-11-15: [Pure functional HTTP APIs in Scala](https://leanpub.com/pfhais) by Jens Grassel
 * 2019-10-31: Refined, des Types sur mesure at [ScalaIO 2019](https://schedule.scala.io/#/talk/87850) by Mohamad Kassir
 * 2019-10-30: [Une API affinée 18 mois](https://dgouyette.github.io/une-api-affinee-18-mois/#/) at [ScalaIO 2019](https://schedule.scala.io/#/talk/83107) by [@dgouyette][@dgouyette]
 * https://blog.colinbreck.com/on-eliminating-error-in-distributed-software-systems/
