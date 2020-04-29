@@ -1,5 +1,6 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to **refined**. You are encouraged to add your own or missing content this list!
 
+* 2020-03-07: [Data Juggling - Part 8 - Getting Started with #refined](https://www.youtube.com/watch?v=aZsmapo1afQ) by [DevInsideYou](https://www.youtube.com/channel/UCSBUwLT9zXhUalKfJrc2q2A)
 * 2020-02-14: [Enhancing the type system with Refined Types](https://www.youtube.com/watch?v=Fx8WXcAZWuk) ([slides](https://speakerdeck.com/julianoalves/enhancing-the-type-system-with-refined-types)) at [Lambda Days 2020](https://www.lambdadays.org/lambdadays2020/juliano-alves) by [@juliano][@juliano]
 * 2019-11-15: [Pure functional HTTP APIs in Scala](https://leanpub.com/pfhais) by Jens Grassel
 * 2019-10-31: Refined, des Types sur mesure at [ScalaIO 2019](https://schedule.scala.io/#/talk/87850) by Mohamad Kassir
