@@ -1,5 +1,6 @@
 This is a list of Stack Overflow questions where **refined** is mentioned:
 
+* https://stackoverflow.com/questions/61979101/scala-how-to-force-converting-a-statement-to-literal/61985038#61985038
 * https://stackoverflow.com/questions/54350436/how-to-use-scala-cats-validated-the-correct-way
 * http://stackoverflow.com/questions/43051076/refined-and-existential-types-for-runtime-values
 * http://stackoverflow.com/questions/40094780/enforcing-non-emptyness-of-scala-varargs-at-compile-time
