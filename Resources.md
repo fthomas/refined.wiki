@@ -1,7 +1,7 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to **refined**. You are encouraged to add your own or missing content this list!
 
 * 2020-04-29: [A simple trick to improve type safety of your Scala code](https://blog.softwaremill.com/a-simple-trick-to-improve-type-safety-of-your-scala-code-ba80559ca092) by [Marcin Kubala](https://blog.softwaremill.com/@marcin.kubala)
-* [Why types matter](https://slides.com/volpegabriel/scala-love-types-matter#/) by [@gvolpe][@gvolpe]
+* 2020-04-18: [Why types matter](https://www.youtube.com/watch?v=n1Y2V4zCZdQ) ([slides](https://slides.com/volpegabriel/scala-love-types-matter#/)) at [Scala Love conf](https://scala.love/gabriel-volpe-why-types-matter/) by [@gvolpe][@gvolpe]
 * 2020-03-07: [Data Juggling - Part 8 - Getting Started with #refined](https://www.youtube.com/watch?v=aZsmapo1afQ) by [DevInsideYou](https://www.youtube.com/channel/UCSBUwLT9zXhUalKfJrc2q2A)
 * 2020-02-14: [Enhancing the type system with Refined Types](https://www.youtube.com/watch?v=Fx8WXcAZWuk) ([slides](https://speakerdeck.com/julianoalves/enhancing-the-type-system-with-refined-types)) at [Lambda Days 2020](https://www.lambdadays.org/lambdadays2020/juliano-alves) by [@juliano][@juliano]
 * 2019-11-15: [Pure functional HTTP APIs in Scala](https://leanpub.com/pfhais) by Jens Grassel
