@@ -1,5 +1,6 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to **refined**. You are encouraged to add your own or missing content this list!
 
+* https://tech.ovoenergy.com/safe-expressive-code-with-refinement-types/
 * https://www.youtube.com/watch?v=IDrGbsupaok
 * 2020-04-29: [A simple trick to improve type safety of your Scala code](https://blog.softwaremill.com/a-simple-trick-to-improve-type-safety-of-your-scala-code-ba80559ca092) by [Marcin Kubala](https://blog.softwaremill.com/@marcin.kubala)
 * 2020-04-18: [Why types matter](https://www.youtube.com/watch?v=n1Y2V4zCZdQ) ([slides](https://slides.com/volpegabriel/scala-love-types-matter#/)) at [Scala Love conf](https://scala.love/gabriel-volpe-why-types-matter/) by [@gvolpe][@gvolpe]
