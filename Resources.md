@@ -1,5 +1,6 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to **refined**. You are encouraged to add your own or missing content this list!
 
+* 2021-04-12: [How we used Refined to improve type safety and error reporting in Scala](https://engineering.contentsquare.com/2021/scala-refined-types/) by [@Bertrand31][@Bertrand31]
 * https://tech.ovoenergy.com/safe-expressive-code-with-refinement-types/
 * https://www.youtube.com/watch?v=IDrGbsupaok
 * https://medium.com/swlh/refined-types-the-good-the-bad-and-the-ugly-ee971e5d9137
@@ -48,6 +49,7 @@ This page lists blog posts, talks, or slides or any other material about or that
 * 2016-04-14: [Refinement Types in Scala mit refined](http://fthomas.github.io/talks/2016-04-14-refined/) beim M-net Developer Day von [@fthomas][@fthomas]
 * 2015-12-11: [Typelevel - the benefits of collaboration](http://milessabin.com/talks/2015/12/11/typelevel-scalax-2015/#79) at [Scala eXchange 2015](https://skillsmatter.com/conferences/6862-scala-exchange-2015) by [@milessabin][@milessabin]
 
+[@Bertrand31]: https://github.com/Bertrand31
 [@btlines]: https://github.com/btlines
 [@dgouyette]: https://github.com/dgouyette
 [@fommil]: https://github.com/fommil
