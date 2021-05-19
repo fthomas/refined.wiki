@@ -1,5 +1,6 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to **refined**. You are encouraged to add your own or missing content this list!
 
+* https://blog.rockthejvm.com/refined-types/
 * 2021-04-12: [How we used Refined to improve type safety and error reporting in Scala](https://engineering.contentsquare.com/2021/scala-refined-types/) by [@Bertrand31][@Bertrand31]
 * https://tech.ovoenergy.com/safe-expressive-code-with-refinement-types/
 * https://www.youtube.com/watch?v=IDrGbsupaok
