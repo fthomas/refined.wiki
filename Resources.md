@@ -2,10 +2,10 @@ This page lists blog posts, talks, or slides or any other material about or that
 
 * 2022-07-14: [Type safety with refined](https://blog.michalp.net/posts/scala/refined/) by [@majk-p][@majk-p]
 * 2021-04-12: [How we used Refined to improve type safety and error reporting in Scala](https://engineering.contentsquare.com/2021/scala-refined-types/) by [@Bertrand31][@Bertrand31]
-* https://tech.ovoenergy.com/safe-expressive-code-with-refinement-types/
 * 2021-03-02: https://medium.com/bestmile/building-a-transportation-cloud-with-microservices-bad4daddd1f4
 * 2020-11-02: https://bszwej.medium.com/domain-driven-design-with-fp-in-scala-21b557f94aa5
 * 2020-10-16: https://engineering.visional.inc/blog/168/scala-refined-newtype/
+* 2020-09-18: https://web.archive.org/web/20230609073505/https://tech.ovoenergy.com/safe-expressive-code-with-refinement-types/
 * 2020-09-09: https://www.youtube.com/watch?v=IDrGbsupaok
 * 2020-09-09: https://blog.rockthejvm.com/refined-types/
 * 2020-08-10: https://medium.com/swlh/combining-purely-functional-property-based-and-docker-integration-tests-in-zio-6a826c5e7e19
