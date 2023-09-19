@@ -17,7 +17,7 @@ This page lists blog posts, talks, or slides or any other material about or that
 * 2019-11-15: [Pure functional HTTP APIs in Scala](https://leanpub.com/pfhais) by Jens Grassel
 * 2019-10-31: Refined, des Types sur mesure at [ScalaIO 2019](https://schedule.scala.io/#/talk/87850) by Mohamad Kassir
 * 2019-10-30: [Une API affinée 18 mois](https://dgouyette.github.io/une-api-affinee-18-mois/#/) at [ScalaIO 2019](https://schedule.scala.io/#/talk/83107) by [@dgouyette][@dgouyette]
-* https://blog.colinbreck.com/on-eliminating-error-in-distributed-software-systems/
+* 2019-09-08: https://blog.colinbreck.com/on-eliminating-error-in-distributed-software-systems/
 * http://vectos.net/posts/2019-06-10-a-functional-ecosystem.html
 * 2019-02-19: [Validate Service Configuration in Scala](https://medium.com/se-notes-by-alexey-novakov/validate-service-configuration-in-scala-85f661c4b5a6) by [@novakov-alexey][@novakov-alexey]
 * 2019-01-28: [Reduce the domain of your types with Refined](https://medium.com/@Methrat0n/reduce-the-domain-of-your-types-with-refined-63e8e2840b15)
