@@ -6,10 +6,10 @@ This page lists blog posts, talks, or slides or any other material about or that
 * 2021-04-12: [How we used Refined to improve type safety and error reporting in Scala](https://engineering.contentsquare.com/2021/scala-refined-types/) by [@Bertrand31][@Bertrand31]
 * https://tech.ovoenergy.com/safe-expressive-code-with-refinement-types/
 * https://www.youtube.com/watch?v=IDrGbsupaok
-* https://medium.com/swlh/refined-types-the-good-the-bad-and-the-ugly-ee971e5d9137
 * 2021-03-02: https://medium.com/bestmile/building-a-transportation-cloud-with-microservices-bad4daddd1f4
 * https://medium.com/swlh/combining-purely-functional-property-based-and-docker-integration-tests-in-zio-6a826c5e7e19
 * 2020-11-02: https://bszwej.medium.com/domain-driven-design-with-fp-in-scala-21b557f94aa5
+* 2020-05-03: https://medium.com/swlh/refined-types-the-good-the-bad-and-the-ugly-ee971e5d9137
 * 2020-04-29: [A simple trick to improve type safety of your Scala code](https://blog.softwaremill.com/a-simple-trick-to-improve-type-safety-of-your-scala-code-ba80559ca092) by [Marcin Kubala](https://blog.softwaremill.com/@marcin.kubala)
 * 2020-04-18: [Why types matter](https://www.youtube.com/watch?v=n1Y2V4zCZdQ) ([slides](https://slides.com/volpegabriel/scala-love-types-matter#/)) at [Scala Love conf](https://scala.love/gabriel-volpe-why-types-matter/) by [@gvolpe][@gvolpe]
 * 2020-03-07: [Data Juggling - Part 8 - Getting Started with #refined](https://www.youtube.com/watch?v=aZsmapo1afQ) by [DevInsideYou](https://www.youtube.com/channel/UCSBUwLT9zXhUalKfJrc2q2A)
