@@ -22,7 +22,7 @@ This page lists blog posts, talks, or slides or any other material about or that
 * 2019-02-19: [Validate Service Configuration in Scala](https://medium.com/se-notes-by-alexey-novakov/validate-service-configuration-in-scala-85f661c4b5a6) by [@novakov-alexey][@novakov-alexey]
 * [Reduce the domain of your types with Refined](https://medium.com/@Methrat0n/reduce-the-domain-of-your-types-with-refined-63e8e2840b15)
 * 2018-10-31: [Type Your Business](https://speakerdeck.com/omervk/type-your-business-at-scalaio-october-2018) at [ScalaIO 2018](https://scala.io/2018/talks.html#/#DTA-1163) by [@omervk][@omervk]
-* https://www.slideshare.net/LukaJacobowitz/testing-in-the-world-of-functional-programming
+* 2018-10-26: https://www.slideshare.net/LukaJacobowitz/testing-in-the-world-of-functional-programming
 * 2018-10-24: [refinedで安全なコードを書く](https://rider-yi.github.io/2018-10-24-refined/) by [@rider-yi][@rider-yi]
 * 2018-10-18: [Combining Refined Types with Type Class Derivation in Scala](https://www.youtube.com/watch?time_continue=402&v=Hq2QWbUXKbE) at [Scala in the City](https://www.signifytechnology.com/blog/2018/10/videos-from-scala-in-the-city-at-sky) by [@lacarvalho91][@lacarvalho91]
 * 2018-09-28: [Refined JSON](http://nequissimus.com/presentations/201809-scalaupnorth-refined/) at [Scala Up North 2018](http://scalaupnorth.com/) by [@NeQuissimus][@NeQuissimus]
