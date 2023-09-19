@@ -9,7 +9,6 @@ This page lists blog posts, talks, or slides or any other material about or that
 * https://medium.com/swlh/refined-types-the-good-the-bad-and-the-ugly-ee971e5d9137
 * 2021-03-02: https://medium.com/bestmile/building-a-transportation-cloud-with-microservices-bad4daddd1f4
 * https://medium.com/swlh/combining-purely-functional-property-based-and-docker-integration-tests-in-zio-6a826c5e7e19
-* https://medium.com/se-notes-by-alexey-novakov/validate-service-configuration-in-scala-85f661c4b5a6
 * 2020-11-02: https://bszwej.medium.com/domain-driven-design-with-fp-in-scala-21b557f94aa5
 * 2020-04-29: [A simple trick to improve type safety of your Scala code](https://blog.softwaremill.com/a-simple-trick-to-improve-type-safety-of-your-scala-code-ba80559ca092) by [Marcin Kubala](https://blog.softwaremill.com/@marcin.kubala)
 * 2020-04-18: [Why types matter](https://www.youtube.com/watch?v=n1Y2V4zCZdQ) ([slides](https://slides.com/volpegabriel/scala-love-types-matter#/)) at [Scala Love conf](https://scala.love/gabriel-volpe-why-types-matter/) by [@gvolpe][@gvolpe]
@@ -20,7 +19,7 @@ This page lists blog posts, talks, or slides or any other material about or that
 * 2019-10-30: [Une API affinée 18 mois](https://dgouyette.github.io/une-api-affinee-18-mois/#/) at [ScalaIO 2019](https://schedule.scala.io/#/talk/83107) by [@dgouyette][@dgouyette]
 * https://blog.colinbreck.com/on-eliminating-error-in-distributed-software-systems/
 * http://vectos.net/posts/2019-06-10-a-functional-ecosystem.html
-* 2019-02-19: [Validate Service Configuration in Scala](https://medium.com/@alexey_novakov/validate-service-configuration-in-scala-85f661c4b5a6) by [@novakov-alexey][@novakov-alexey]
+* 2019-02-19: [Validate Service Configuration in Scala](https://medium.com/se-notes-by-alexey-novakov/validate-service-configuration-in-scala-85f661c4b5a6) by [@novakov-alexey][@novakov-alexey]
 * [Reduce the domain of your types with Refined](https://medium.com/@Methrat0n/reduce-the-domain-of-your-types-with-refined-63e8e2840b15)
 * 2018-10-31: [Type Your Business](https://speakerdeck.com/omervk/type-your-business-at-scalaio-october-2018) at [ScalaIO 2018](https://scala.io/2018/talks.html#/#DTA-1163) by [@omervk][@omervk]
 * https://www.slideshare.net/LukaJacobowitz/testing-in-the-world-of-functional-programming
