@@ -1,6 +1,6 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to **refined**. You are encouraged to add your own or missing content this list!
 
-* https://www.awwsmm.com/blog/make-invalid-states-unrepresentable
+* 2024-02-01: [Make Invalid States Unrepresentable](https://www.awwsmm.com/blog/make-invalid-states-unrepresentable)
 * 2022-07-14: [Type safety with refined](https://blog.michalp.net/posts/scala/refined/) by [@majk-p][@majk-p]
 * 2021-04-12: [How we used Refined to improve type safety and error reporting in Scala](https://engineering.contentsquare.com/2021/scala-refined-types/) by [@Bertrand31][@Bertrand31]
 * 2021-03-02: https://medium.com/bestmile/building-a-transportation-cloud-with-microservices-bad4daddd1f4
